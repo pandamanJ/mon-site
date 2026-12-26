@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>contact - Mon site personnel</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/contact.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Le site de Mohamed</h1>
+    <p>Mohamed Jallouli - 1ère année GI à l'IIT</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="parcours.html">Parcours</a></li>
+      <li><a href="competences.html">Compétences</a></li>
+      <li><a href="experiences.html" >Expériences</a></li>
+      <li><a href="evenements.html">Évènements</a></li>
+      <li><a href="matieres.html">Matières</a></li>
+      <li><a href="passions.html">Passions</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="contact.html"class="actif">Contact</a></li>
+      <li><a href="temoignage.html">Témoignage</a></li>
+    </ul>
+  </nav>
+
+       <section>
+    <h2>Contactez-moi</h2>
+    <form onsubmit="return envoyer()">
+      <p>
+        <label for="nom">Votre nom :</label>
+        <input type="text" id="nom" required>
+      </p>
+      <p>
+        <label for="message">Votre message :</label><br>
+        <textarea id="message" rows="5" cols="40" required></textarea>
+      </p>
+      <input type="submit" value="Envoyer">
+    </form>
+  </section>
+
+  
+</body>
+</html>

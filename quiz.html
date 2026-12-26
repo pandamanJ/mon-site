@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>quiz - Mon site personnel</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/quiz.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Le site de Mohamed</h1>
+    <p>Mohamed Jallouli - 1ère année GI à l'IIT</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="parcours.html">Parcours</a></li>
+      <li><a href="competences.html">Compétences</a></li>
+      <li><a href="experiences.html" >Expériences</a></li>
+      <li><a href="evenements.html">Évènements</a></li>
+      <li><a href="matieres.html">Matières</a></li>
+      <li><a href="passions.html">Passions</a></li>
+      <li><a href="quiz.html" class="actif">Quiz</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="temoignage.html">Témoignage</a></li>
+    </ul>
+  </nav>
+
+        <section>
+    <h2>Quiz : les secrets du game design</h2>
+    <form id="formQuiz">
+
+      <fieldset>
+        <legend>1. Pouvoir sauter juste après avoir quitté une plateforme s'appelle :</legend>
+        <label><input type="radio" name="q1" value="a"> Coyote time</label><br>
+        <label><input type="radio" name="q1" value="b"> Double saut</label><br>
+        <label><input type="radio" name="q1" value="c"> Lag</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>2. Appuyer sur saut juste avant d'atterrir, et le saut est pris en compte :</legend>
+        <label><input type="radio" name="q2" value="a"> Auto-jump</label><br>
+        <label><input type="radio" name="q2" value="b"> Jump buffering</label><br>
+        <label><input type="radio" name="q2" value="c"> Turbo</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>3. Pour être indulgent, la hitbox d'un piège est souvent :</legend>
+        <label><input type="radio" name="q3" value="a"> Plus grande que l'image</label><br>
+        <label><input type="radio" name="q3" value="b"> Plus petite que l'image</label><br>
+        <label><input type="radio" name="q3" value="c"> Absente</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>4. Appui court = petit saut, appui long = grand saut :</legend>
+        <label><input type="radio" name="q4" value="a"> Triple saut</label><br>
+        <label><input type="radio" name="q4" value="b"> Saut fixe</label><br>
+        <label><input type="radio" name="q4" value="c"> Saut à hauteur variable</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>5. Qu'est-ce qu'une hitbox ?</legend>
+        <label><input type="radio" name="q5" value="a"> Le menu du jeu</label><br>
+        <label><input type="radio" name="q5" value="b"> La zone invisible qui détecte les collisions</label><br>
+        <label><input type="radio" name="q5" value="c"> La barre de vie</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>6. Un objet très rapide traverse un mur sans le toucher :</legend>
+        <label><input type="radio" name="q6" value="a"> Tunneling</label><br>
+        <label><input type="radio" name="q6" value="b"> Rendering</label><br>
+        <label><input type="radio" name="q6" value="c"> Streaming</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>7. Le « delta time » sert à :</legend>
+        <label><input type="radio" name="q7" value="a"> Changer les couleurs</label><br>
+        <label><input type="radio" name="q7" value="b"> Sauvegarder la partie</label><br>
+        <label><input type="radio" name="q7" value="c"> Garder la même vitesse quel que soit le nombre d'images par seconde</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>8. Aider les joueurs en retard dans une course s'appelle :</legend>
+        <label><input type="radio" name="q8" value="a"> Speedrun</label><br>
+        <label><input type="radio" name="q8" value="b"> Rubber banding</label><br>
+        <label><input type="radio" name="q8" value="c"> Respawn</label>
+      </fieldset>
+
+            <fieldset>
+        <legend>9. Dans Minecraft, le monde est chargé :</legend>
+        <label><input type="radio" name="q9" value="a"> En entier au démarrage</label><br>
+        <label><input type="radio" name="q9" value="b"> Une seule case à la fois</label><br>
+        <label><input type="radio" name="q9" value="c"> Par morceaux appelés « chunks », autour du joueur</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>10. Dans les mondes ouverts, les objets très loin sont souvent :</legend>
+        <label><input type="radio" name="q10" value="a"> Affichés avec moins de détails (LOD)</label><br>
+        <label><input type="radio" name="q10" value="b"> Affichés avec plus de détails</label><br>
+        <label><input type="radio" name="q10" value="c"> Toujours supprimés du jeu</label>
+      </fieldset>
+
+            <input type="button" value="Valider" onclick="corriger()">
+      <input type="reset" value="Recommencer" onclick="effacer()">
+    </form>
+
+    <h3 id="note"></h3>
+    <ol id="corrections"></ol>
+  </section>
+
+    <footer>
+    <p>&copy; 2026 Mohamed Jallouli</p>
+  </footer>
+</body>
+</html>
